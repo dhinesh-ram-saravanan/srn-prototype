@@ -245,7 +245,7 @@ document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
   document.querySelector('.lockup .m').src='assets/mytvs/mytvs-logo'+(v==='l5'?'':'-on-dark')+'.webp';
   document.querySelector('.photo').src='assets/hero/'+n+'.webp';R.style.setProperty('--pos',pos);
   try{localStorage.setItem('srnLook',JSON.stringify(E.map(e=>e.value)))}catch(e){}};
- E.forEach(e=>e.onchange=set);set()}
+ E.forEach(e=>e.onchange=set);set();if(matchMedia('(max-width:860px)').matches)document.querySelector('.sw').open=false}// phones start with the panel folded
 
 // Intro: the logo builds itself on a plain screen, flies to the header, and only then is the home page shown.
 // Plays on every load; skipped for reduced motion.
