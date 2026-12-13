@@ -119,6 +119,17 @@ footer li:first-child{border:0;padding-left:0}
   footer{flex-direction:column;align-items:flex-start;gap:14px;padding-block:20px}footer address{align-items:flex-start;line-height:1.4}
   footer ul{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;width:100%}footer li{border:0;padding:0}
   .big{width:94vw;gap:3%}
+  /* phone proportions: header and bottom line ~8% each, both strips together ~18%, the photo and booking get the rest */
+  body{height:100dvh;grid-template-rows:auto auto 1fr auto auto auto}
+  .hero{min-height:0;padding-block:16px}
+  .brands li{width:96px;height:50px}.brands img{height:22px;max-width:64px}
+  .svcs li{width:132px;height:64px;gap:5px;font-size:12px}.svcs svg{width:22px;height:22px}
+  .track li::after{height:28px;margin-top:-14px}
+  footer{flex-direction:row;flex-wrap:nowrap;gap:0;padding-block:10px;font-size:12.5px}
+  footer address{align-items:center;min-width:0}
+  footer address span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  footer address .st{display:none}
+  footer ul{display:none}
 }
 
 /* options switcher: temporary, so the client can pick a colour scheme, hero photo and bottom-line colour. Remove once chosen. */
@@ -151,8 +162,8 @@ footer li:first-child{border:0;padding-left:0}
 .sw select{height:32px;font-size:14px;background:#fff;color:#111;border:0}
 @media(max-width:860px){
   /* phones: the menus sit in the page under the header, not floating over it */
-  body{grid-template-rows:none}header{order:-2}
-  .sw{order:-1;position:static;width:auto;border-radius:0;padding:10px 18px;background:#000}
+  header{order:-2}
+  .sw{order:-1;position:static;width:auto;border-radius:0;padding:6px 18px;background:#000;font-size:12px}.sw summary{padding:2px 0}
   .sw select{height:40px}
   [data-fx=t] form label::before{font-size:16px}
 }
@@ -190,7 +201,7 @@ footer li:first-child{border:0;padding-left:0}
 
 <footer class="gut">
   <address><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
-    <span>No. 314/1, Swami Vivekananda Road, SSM Nagar, New Perungalathur, Chennai 600063</span></address>
+    <span><span class="st">No. 314/1, Swami Vivekananda Road, </span>SSM Nagar, New Perungalathur, Chennai 600063</span></address>
   <ul aria-label="Our promises"><li>Estimate before work</li><li>Genuine parts</li><li>On-time delivery</li><li>Opening soon</li></ul>
 </footer>
 
